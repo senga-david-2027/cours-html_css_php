@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plateforme gratuite pour apprendre HTML5, CSS3 et PHP du débutant à l'avancé">
+  <title>WebAcadémie — HTML, CSS & PHP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span>Web<b>Académie</b></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+      <a href="#accueil" class="active">Accueil</a>
+      <a href="#html">HTML</a>
+      <a href="#css">CSS</a>
+      <a href="#php">PHP</a>
+      <a href="#exercices">Exercices</a>
+      <a href="#projets">Projets</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Formation web complète</span>
+        <h1>De zéro à développeur <span>web professionnel</span></h1>
+        <p>Apprenez HTML5, CSS3 et PHP avec des cours structurés, des exemples pratiques et plus de 140 exercices corrigés.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#html">Commencer maintenant</a>
+          <a class="button ghost" href="#exercices">Voir les exercices</a>
+        </div>
+      </div>
+      <div class="code-window" aria-label="Exemple de code PHP">
+        <div class="window-bar"><i></i><i></i><i></i><span>bonjour.php</span></div>
+        <pre><code><span class="php-tag">&lt;?php</span>
+$langages = ["HTML", "CSS", "PHP"];
+
+foreach ($langages as $langage) {
+    echo "&lt;strong&gt;$langage&lt;/strong&gt;";
+}
+<span class="php-tag">?&gt;</span></code></pre>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Statistiques de la formation">
+      <article><strong>3</strong><span>technologies</span></article>
+      <article><strong>140+</strong><span>exercices corrigés</span></article>
+      <article><strong>46</strong><span>leçons organisées</span></article>
+      <article><strong>100%</strong><span>en français</span></article>
+    </section>
+
+    <section id="html" class="course-section">
+      <div class="section-heading">
+        <span class="course-number orange">01</span>
+        <div><span class="eyebrow">Structurez le web</span><h2>HTML5</h2></div>
+      </div>
+      <div id="html-lessons" class="lesson-grid"></div>
+    </section>
+
+    <section id="css" class="course-section alternate">
+      <div class="section-heading">
+        <span class="course-number blue">02</span>
+        <div><span class="eyebrow">Mettez en forme</span><h2>CSS3</h2></div>
+      </div>
+      <div id="css-lessons" class="lesson-grid"></div>
+    </section>
+
+    <section id="php" class="course-section">
+      <div class="section-heading">
+        <span class="course-number purple">03</span>
+        <div><span class="eyebrow">Rendez les sites dynamiques</span><h2>PHP</h2></div>
+      </div>
+      <div id="php-lessons" class="lesson-grid"></div>
+    </section>
+
+    <section id="exercices" class="exercise-section">
+      <div class="section-heading">
+        <div><span class="eyebrow">Pratiquez vos connaissances</span><h2>Exercices corrigés</h2></div>
+      </div>
+      <div class="exercise-toolbar">
+        <div class="filter-buttons" aria-label="Filtrer les exercices">
+          <button type="button" class="filter active" data-filter="html">HTML <span id="html-count">42</span></button>
+          <button type="button" class="filter" data-filter="css">CSS <span id="css-count">50</span></button>
+          <button type="button" class="filter" data-filter="php">PHP <span id="php-count">50</span></button>
+        </div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="exercise-search" type="search" placeholder="Rechercher un exercice"></label>
+      </div>
+      <div id="exercise-list" class="exercise-list"></div>
+    </section>
+
+    <section id="projets" class="projects-section">
+      <div class="section-heading">
+        <div><span class="eyebrow">Passez à la pratique</span><h2>Projets pratiques</h2></div>
+      </div>
+      <div id="project-grid" class="project-grid"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <a class="brand" href="#accueil"><span class="brand-mark">&lt;/&gt;</span><span>Web<b>Académie</b></span></a>
+    <p>Apprendre. Pratiquer. Créer.</p>
+  </footer>
+  <dialog id="lesson-dialog" class="lesson-dialog">
+    <button id="close-lesson" class="dialog-close" type="button" aria-label="Fermer la leçon">×</button>
+    <div id="lesson-dialog-content"></div>
+  </dialog>
+  <button id="back-top" class="back-top" type="button" aria-label="Retour en haut">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
